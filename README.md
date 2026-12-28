@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3895-count-digit-appearances](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Stack
@@ -1119,6 +1120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3788-maximum-score-of-a-split](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3788-maximum-score-of-a-split) |
 | [3903-smallest-stable-index-i](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Manacher
 |  |
 | ------- |
