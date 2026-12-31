@@ -672,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/2409-count-days-spent-together) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2550-count-collisions-of-monkeys-on-a-polygon](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/2550-count-collisions-of-monkeys-on-a-polygon) |
+| [2579-count-total-number-of-colored-cells](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/2579-count-total-number-of-colored-cells) |
 | [2614-prime-in-diagonal](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/2614-prime-in-diagonal) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Devarsh10006/LeetCode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
